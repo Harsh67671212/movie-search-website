@@ -84,7 +84,7 @@ return (
         onClick={handleSearch}
         className="bg-yellow-300 p-1 font-semibold rounded-2xl transition-transform duration-300 ease-in-out scale-110 hover:scale-100 mt-3"
       >
-        Here
+        Search 
       </button>
     </div>
    
@@ -92,7 +92,7 @@ return (
 
     <div className="mr-3 mt-4 flex flex-row gap-6 text-white font-semibold">
       <NavLink className="transition-transform duration-300 ease-in-out  hover:scale-110 text-2xl" to="/">Home</NavLink>
-      <NavLink className="transition-transform duration-300 ease-in-out hover:scale-110 text-2xl" to="/about">About</NavLink>
+      <NavLink className="transition-transform duration-300 ease-in-out hover:scale-110 text-2xl" to="/about">Info</NavLink>
       <NavLink className=" transition-transform duration-300 ease-in-out hover:scale-110 text-2xl " to="/contact">Contact Us</NavLink>
     </div>
   </div>
