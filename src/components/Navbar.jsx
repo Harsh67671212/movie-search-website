@@ -84,7 +84,7 @@ return (
         onClick={handleSearch}
         className="bg-yellow-300 p-1 font-semibold rounded-2xl transition-transform duration-300 ease-in-out scale-110 hover:scale-100 mt-3"
       >
-        Search here
+        Here
       </button>
     </div>
    
